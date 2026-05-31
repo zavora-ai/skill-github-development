@@ -1,36 +1,9 @@
 ---
 name: github-development
 description: Orchestrate GitHub development workflows — PR code reviews with structured feedback, issue triage, branch management, release coordination, and code search. Use when reviewing pull requests, creating or managing issues, searching code, checking PR status, creating branches, managing releases, or coordinating development workflows.
-version: "1.0.0"
 license: Apache-2.0
 compatibility: Requires mcp-github server connected with GitHub PAT. Optional: mcp-slack for PR notifications, mcp-jira for issue linking.
-allowed-tools:
-  - search_repos
-  - get_repo
-  - list_branches
-  - get_file_contents
-  - search_code
-  - list_pull_requests
-  - get_pull_request
-  - get_pr_diff
-  - create_review
-  - create_issue
-  - update_issue
-  - create_pull_request
-  - merge_pull_request
-  - create_branch
-  - delete_branch
-tags:
-  - devops
-  - github
-  - code-review
-  - pull-requests
-  - issues
-  - releases
-references:
-  - references/tool-sequences.md
-  - references/cross-mcp-workflows.md
-  - references/examples.md
+allowed-tools: [search_repos, get_repo, list_branches, get_file_contents, search_code, list_pull_requests, get_pull_request, get_pr_diff, create_review, create_issue, update_issue, create_pull_request, merge_pull_request, create_branch, delete_branch]
 metadata:
   author: Zavora AI
   mcp-server: mcp-github
